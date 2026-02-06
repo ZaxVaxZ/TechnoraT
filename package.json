@@ -1,0 +1,27 @@
+{
+	"name": "technorat",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Tech-focused digital magazine",
+	"main": "index.js",
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start"
+	},
+	"dependencies": {
+		"next": "^16.1.4",
+		"react": "^19.2.3",
+		"react-dom": "^19.2.3"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ZaxVaxZ/TechnoraT.git"
+	},
+	"author": "Ej Ham",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/ZaxVaxZ/TechnoraT/issues"
+	},
+	"homepage": "https://github.com/ZaxVaxZ/TechnoraT#readme"
+}
