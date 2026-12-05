@@ -24,8 +24,8 @@ export const generateStaticParams = async () => {
   }));
 };
 
-function PostPage(props: any) {
-  const slug = props.params.slug;
+async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
 
   const post = getPostContent(slug);
   if (post == null) {

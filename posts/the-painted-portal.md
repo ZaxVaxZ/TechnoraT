@@ -3,7 +3,7 @@ title: "The Painted Portal"
 subtitle: "It held a secret within its walls, a subtle tale waiting to be discovered."
 date: "2023-07-10"
 cr: ["https://www.artstation.com/shizuorin"]
-featured_image: "/images/painted-portal.jpeg"
+featured_image: "/images/Livingroom.jpg"
 category: ["News"]
 author: "NSt Writer"
 ---

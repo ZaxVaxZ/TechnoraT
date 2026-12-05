@@ -2,7 +2,7 @@
 title: "The Hidden Melody"
 subtitle: "Melodia's Melodies was its name, and within its walls, a subtle story unfolded."
 date: "2023-07-06"
-featured_image: "/images/music-shop.jpeg"
+featured_image: "/images/Nighttown.jpg"
 category: ["News"]
 author: "NSt Writer"
 ---

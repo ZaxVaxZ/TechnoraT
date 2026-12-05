@@ -2,7 +2,7 @@
 title: "The Mysterious Apothecary"
 subtitle: "Tucked away in a quiet corner of Knockturn Alley, amidst the shadows and whispers, stood a shop that held the secrets of forgotten potions and arcane ingredients."
 date: "2023-06-14"
-featured_image: "/images/apothecary.jpeg"
+featured_image: "/images/Mountain.jpg"
 category: ["News"]
 author: "NSt Writer"
 ---

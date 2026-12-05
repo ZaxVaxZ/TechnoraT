@@ -11,14 +11,6 @@ const inter = Urbanist({
 });
 
 function RootLayout({ children }: { children: React.ReactNode }) {
-  const footer = (
-    <footer>
-      <div className="border-t border-slate-500 mt-6 py-6 text-center text-slate-400">
-        <p>© NS Thingy</p>
-      </div>
-    </footer>
-  );
-
   return (
     <html lang="en" className={inter.className}>
       <head />

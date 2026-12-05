@@ -2,7 +2,7 @@
 title: "Whispers and Wonders"
 subtitle: "Whispers and Wonders was its name, a haven for those seeking unique curiosities and rare magical artifacts."
 date: "2023-07-09"
-featured_image: "/images/whispers-and-wonders-shop.jpeg"
+featured_image: "/images/Redtree.jpg"
 category: ["News", "Test"]
 author: "NSt Writer"
 ---

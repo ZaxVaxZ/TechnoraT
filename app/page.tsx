@@ -1,6 +1,5 @@
 import PostPreview from "@/components/PostPreview";
 import getPostMetadata from "@/components/getPostMetadata";
-import Link from "next/link";
 
 const HomePage = () => {
   const postMetadata = getPostMetadata();

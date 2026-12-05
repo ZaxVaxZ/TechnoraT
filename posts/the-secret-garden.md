@@ -2,7 +2,7 @@
 title: "The Secret Garden"
 subtitle: "This is the tale of the garden and the enchantment it bestowed upon those who discovered its secluded beauty."
 date: "2023-05-28"
-featured_image: "/images/garden-potter.jpeg"
+featured_image: "/images/Seaside.jpg"
 category: ["Best"]
 author: "NSt Writer"
 ---
